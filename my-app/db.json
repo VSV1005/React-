@@ -1,0 +1,127 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "title": "Двигател",
+      "count": "150 000+ части"
+    },
+    {
+      "id": "2",
+      "title": "Спирачна Система",
+      "count": "80 000+ части"
+    },
+    {
+      "id": "3",
+      "title": "Окачване",
+      "count": "95 000+ части"
+    },
+    {
+      "id": "4",
+      "title": "Турбокомпресори",
+      "count": "12 000+ части"
+    },
+    {
+      "id": "5",
+      "title": "Акумулатори",
+      "count": "5 000+ части"
+    },
+    {
+      "id": "6",
+      "title": "Масла и Консумативи",
+      "count": "30 000+ части"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Бутало за Двигател Nural",
+      "category": "Двигател",
+      "price": "145 €",
+      "image": "/images/butalo.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Гарнитура глава Elring",
+      "category": "Двигател",
+      "price": "45 €",
+      "image": "/images/garnitura.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Спирачни дискове Brembo",
+      "category": "Спирачна Система",
+      "price": "120 €",
+      "image": "/images/diskoveBrembo.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Накладки TRW",
+      "category": "Спирачна Система",
+      "price": "65 €",
+      "image": "/images/nakladki-trw.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Амортисьор Sachs",
+      "category": "Окачване",
+      "price": "85 €",
+      "image": "/images/amortisior.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Турбина Garrett за 2.0 TDI",
+      "category": "Турбокомпресори",
+      "price": "850 €",
+      "image": "/images/turbinaGarret.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Клапан за турно N75 Pierburg",
+      "category": "Турбокомпресори",
+      "price": "95 €",
+      "image": "/images/klapanTurbo.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Акумулатор Bosch S4 74Ah",
+      "category": "Акумулатори",
+      "price": "185 €",
+      "image": "/images/akumulatorBosch.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Акумулатор Varta Blue Dynamic 60Ah",
+      "category": "Акумулатори",
+      "price": "145 €",
+      "image": "/images/akumulatorVarta.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Моторно масло Castrol Edge 5W30 5L",
+      "category": "Масла и Консумативи",
+      "price": "95 €",
+      "image": "/images/maslo.jpg"
+    },
+    {
+      "id": "11",
+      "name": "Въздушен филтър MANN",
+      "category": "Масла и Консумативи",
+      "price": "25 €",
+      "image": "/images/filtur.jpg"
+    }
+  ],
+  "users": [
+    {
+      "fullName": "test",
+      "email": "test@abv.bg",
+      "password": "123456",
+      "id": "smlwRDDvhWE"
+    },
+    {
+      "fullName": "Ивайло Васов",
+      "email": "ivo.vasov@abv.bg",
+      "password": "123456",
+      "id": "GA4uqPg"
+    }
+  ]
+}
